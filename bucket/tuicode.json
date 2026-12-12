@@ -1,16 +1,16 @@
 {
-    "version": "0.9.29",
+    "version": "0.9.30",
     "description": "Minimalist terminal code editor for working over SSH",
     "homepage": "https://github.com/mentaldesk/TuiCode",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mentaldesk/TuiCode/releases/download/v0.9.29/tuicode-0.9.29-win-x64.zip",
-            "hash": "67d35a26cc26b927656921d348db06f91d49cb42a42bcb839dcd671eb28f1a1d"
+            "url": "https://github.com/mentaldesk/TuiCode/releases/download/v0.9.30/tuicode-0.9.30-win-x64.zip",
+            "hash": "0aea90ac73487e9f19c7b5d9272bb7f21e689c7d04eae19d8010c5c527a35e4f"
         },
         "arm64": {
-            "url": "https://github.com/mentaldesk/TuiCode/releases/download/v0.9.29/tuicode-0.9.29-win-arm64.zip",
-            "hash": "78ad1b067a8f3342c808252e8791e42eac483b3bd281d3e194cb4b9f0468e3ce"
+            "url": "https://github.com/mentaldesk/TuiCode/releases/download/v0.9.30/tuicode-0.9.30-win-arm64.zip",
+            "hash": "b0ef71d1633f2411698d4c70608db21d87a4b5c76842ddeca97fbab0dd3d300b"
         }
     },
     "bin": [
